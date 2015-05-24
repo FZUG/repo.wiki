@@ -8,7 +8,7 @@
 
 `$ dnf install [PackageName]`
 
-`$ yum localinstall [PackageName]`
+`$ yum install [PackageName]`
 
 
 3.查看软件包列表   
