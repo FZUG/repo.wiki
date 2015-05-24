@@ -7,6 +7,7 @@
 2.安装软件   
 
 `$ dnf install [PackageName]`
+
 `$ yum localinstall [PackageName]`
 
 
