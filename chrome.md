@@ -9,7 +9,7 @@
 2.安装 Chrome   
 ```
 $ dnf install google-chrome-{stable,beta,unstable}      (FOR Fedora 22+) 
-$ yum install google-chrome-{stable,beta,unstable}      (FOR Fedora 21-) 
+$ yum install google-chrome-{stable,beta,unstable}      (FOR RHEL/Fedora 21-) 
 $ zypper install google-chrome-{stable,beta,unstable}   (FOR openSUSE)
 ```
 
