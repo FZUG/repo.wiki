@@ -34,11 +34,12 @@ $ zypper install google-chrome-{stable,beta,unstable}   (FOR openSUSE)
 
 访问 http://repo.fdzh.org/chrome/dmg , 并选择相应版本下载安装即可.
 
-**Bug report**
-- 
-https://github.com/FZUG/repo/issues
 
 ## Andorid
 
 访问 http://apps.evozi.com/apk-downloader/?id=com.android.chrome 
 点击 Generate 后点击 Click here 按钮下载最新版离线安装包
+
+**Bug report**
+- 
+https://github.com/FZUG/repo/issues
