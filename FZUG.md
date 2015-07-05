@@ -1,21 +1,23 @@
 # Installation Guide
-1.下载 FZUG.repo 并保存
+1.下载 FZUG 源并保存
 
-`$ wget http://repo.fdzh.org/FZUG/FZUG.repo -P /etc/yum.repos.d/`
+`$ dnf config-manager --add-repo=http://repo.fdzh.org/FZUG/FZUG.repo` (For Fedora 22+)
+
+或 `$ wget http://repo.fdzh.org/FZUG/FZUG.repo -P /etc/yum.repos.d/` 
 
 
 2.安装软件   
 
-`$ dnf install [PackageName]`
+`$ dnf install [PackageName]`(For Fedora 22+)
 
 `$ yum install [PackageName]`
 
 
 3.查看软件包列表   
 
-`$ dnf list --disablerepo=* --enablerepo=FZUG`
+`$ dnf list --disablerepo=* --enablerepo=FZUG`(For Fedora 22+)
 
 
-Bug report
+反馈问题/建议
 -
-https://github.com/FZUG/repo/issues
+https://github.com/FZUG/repo/issues/new
