@@ -5,8 +5,8 @@
 1.下载 google-chrome.repo 并保存
 
 ```
-$ wget http://repo.fdzh.org/chrome/google-chrome.repo -P /etc/yum.repos.d/  # Fedora/RHEL  
-$ wget http://repo.fdzh.org/chrome/google-chrome.repo -P /etc/zypp/repos.d/  # openSUSE  
+$ wget http://repo.fdzh.org/chrome/google-chrome-mirrors.repo -P /etc/yum.repos.d/  # Fedora/RHEL  
+$ wget http://repo.fdzh.org/chrome/google-chrome-mirrors.repo -P /etc/zypp/repos.d/  # openSUSE  
 或使用 zypper ar URL NAME 添加源  
 ```
 
