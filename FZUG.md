@@ -17,6 +17,9 @@
 
 `$ dnf list --disablerepo=* --enablerepo=FZUG`(For Fedora 22+)
 
+>注：
+一些软件依赖 rpmfusion 源，请[自行添加](http://hack.fdzh.org/item?id=594)。
+
 
 反馈问题/建议
 -
