@@ -1,19 +1,20 @@
 # Installation Guide
-1. Add FZUG repository
+
+1.Add FZUG repository
 
 `$ dnf config-manager --add-repo=http://repo.fdzh.org/FZUG/FZUG.repo` (For Fedora 22+)
 
 Or `$ wget http://repo.fdzh.org/FZUG/FZUG.repo -P /etc/yum.repos.d/` 
 
 
-2. Install Software   
+2.Install Software   
 
 `$ dnf install [PackageName]`(For Fedora 22+)
 
 `$ yum install [PackageName]`
 
 
-3. Package list   
+3.Package list   
 
 `$ dnf list --disablerepo=* --enablerepo=FZUG`(For Fedora 22+)
 
