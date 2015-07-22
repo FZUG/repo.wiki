@@ -25,7 +25,7 @@ $ zypper install google-chrome-{stable,beta,unstable}   (FOR openSUSE)
 `$ wget http://repo.fdzh.org/chrome/google-chrome.list -P /etc/apt/sources.list.d/`
 
 2.安装 Chrome
-   
+
 `$ apt-get install google-chrome-{stable,beta,unstable}`
 
 
@@ -44,6 +44,5 @@ $ zypper install google-chrome-{stable,beta,unstable}   (FOR openSUSE)
 访问 http://apps.evozi.com/apk-downloader/?id=com.android.chrome 
 点击 Generate 后点击 Click here 按钮下载最新版离线安装包
 
-**Bug report**
-- 
+# 反馈
 https://github.com/FZUG/repo/issues
