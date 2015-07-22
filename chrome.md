@@ -1,4 +1,4 @@
-# Installation Guide
+# 安装指南
 
 ## Fedora/RHEL/openSUSE
 
