@@ -1,5 +1,6 @@
-# Installation Guide
-1.下载 FZUG 源并保存
+# 安装指南
+
+1.添加 FZUG 源
 
 `$ dnf config-manager --add-repo=http://repo.fdzh.org/FZUG/FZUG.repo` (For Fedora 22+)
 
@@ -21,6 +22,5 @@
 一些软件依赖 rpmfusion 源，请[自行添加](http://hack.fdzh.org/item?id=594)。
 
 
-反馈问题/建议
--
+# 反馈问题/建议
 https://github.com/FZUG/repo/issues/new
