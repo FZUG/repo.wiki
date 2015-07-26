@@ -2,6 +2,10 @@
 
 [安装 Chrome](https://github.com/FZUG/repo/wiki/chrome) (For Linux/Windows/OS X)
 
+[Fedora 中使用 yaourt](https://github.com/FZUG/repo/wiki/%E4%BD%BF%E7%94%A8-yaourt)
+
 [Add FZUG repository](https://github.com/FZUG/repo/wiki/FZUG-en) (For Fedora Only)
 
 [Installation Chrome](https://github.com/FZUG/repo/wiki/chrome-en) (For Linux/Windows/OS X)
+
+[Use yaourt in Fedora](https://github.com/FZUG/repo/wiki/use-yaourt)
