@@ -72,6 +72,7 @@ $ yaourt -Q   # 查询已安装软件包
 ```
 
 5.为何安装 Archlinux 软件包？Ubuntu 不行？
+
 Archlinux 严格遵守 FHS，文件系统目录结构非常标准，与 Fedora 兼容。同时，Archlinux、Fedora 的开发速度都非常快，基本能够保证两个库中的软件 ABI 兼容。
 
 现在，翻翻 AUR 看看有什么好玩的软件吧。Fedora + Archlinux 限制你的只有你的思想。
