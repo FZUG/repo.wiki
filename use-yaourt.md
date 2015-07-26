@@ -1,11 +1,11 @@
 # Use yaourt in Fedora
 
-1.What yaourt?
+### 0.What is yaourt?
 
-Yaourt is a command line interface program which complete pacman for installing software on Archlinux.   
-Now, Fedora can easily use yaourt that installation AUR's packages.
+Yaourt (Yet AnOther User Repository Tool) is a wrapper for pacman which adds automated access to the AUR. Yaourt uses the same syntax as pacman.[1] 
+From now, Fedora users can easily use yaourt to install AUR's packages. Thx to [@1dot75cm](https://github.com/FZUG/repo/commit/d88fa4919ca99237b19000ede9b42f5c4de940b6).
 
-$ Overview
+#### Overview
 - AUR support (search, install, check conflict and dependency)
 - Interactive search and install
 - Building packages directly from ABS source
@@ -14,14 +14,14 @@ $ Overview
 - Search orphans and test local database
 - Support splitted packages
 
-2.Installation yaourt
+### 1.Installation yaourt
 
-Add FZUG repository, execution follow command:   
+[Add FZUG repository](https://github.com/FZUG/repo/wiki/FZUG-en), then execute the following command:   
 `$ dnf install yaourt`
 
-3.Configuration yaourt/pacman
+### 2.Configuration
 
-Configuration pacman:
+Configuration for pacman:
 ```
 $ vim /etc/pacman.conf
 [options]
@@ -54,7 +54,7 @@ Server = http://repo.archlinux.fr/$arch
 sync repository：
 `$ pacman -Sy`
 
-4.Example
+### 3.Install packages
 
 For example, we will be install ppsspp.
 
@@ -71,8 +71,12 @@ $ yaourt -R ppsspp   # remove ppsspp
 $ yaourt -Q   # query installed packages
 ```
 
-5.Why installation Archlinux's package? Why not Ubuntu? 
+### FAQ:
+Q: Why Archlinux's package? Why not Ubuntu? 
 
-Archlinux strictly abide by the FHS, the file system directory structure is very standard, compatible with Fedora. At the same time, Archlinux and Fedora's development speed is very fast, basic can guarantee two software ABI compatibility in the repository.
+A: Archlinux strictly abide by the FHS, the file system directory structure is very standard, compatible with Fedora. At the same time, Archlinux and Fedora's development speed is very fast ,the compatibility between them is not guaranteed, these things may eat all of the cheese in your house.YMMV.
 
-Now, Look about AUR what interesting software. Fedora + Archlinux limit your only your mind.
+Happy Hacking! 
+
+
+[1] https://wiki.archlinux.org/index.php/Yaourt
