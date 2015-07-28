@@ -1,11 +1,11 @@
 # Fedora 使用 yaourt
 
-1.什么是 yaourt？
+### 1.什么是 yaourt？
 
 Yaourt 是一款基于 Pacman 的 Archlinux 包管理工具，采用 Bash 编写。  
 现在，Fedora 可以方便的使用 yaourt 安装 AUR 中的软件。
 
-### yaourt 特点
+#### yaourt 特点
 - 支持 AUR
 - 交互式搜索/安装
 - 支持从 ABS 源码构建软件包
@@ -14,12 +14,12 @@ Yaourt 是一款基于 Pacman 的 Archlinux 包管理工具，采用 Bash 编写
 - 搜索孤儿包并测试本地数据库
 - 支持分裂包
 
-2.安装 yaourt
+### 2.安装 yaourt
 
 添加 FZUG 源后，使用以下命令进行安装：   
 `$ dnf install yaourt`
 
-3.配置 yaourt/pacman
+### 3.配置 yaourt/pacman
 
 配置 pacman 在隔离的环境中安装包：
 ```
@@ -58,7 +58,15 @@ Server = http://repo.archlinuxcn.org/$arch
 同步源信息：
 `$ pacman -Sy`
 
-4.安装示例
+使用外部下载工具替换 wget：
+```
+# vim /etc/pacman.conf  # pacman
+XferCommand = /usr/bin/axel -a %u -o %o
+# vim /etc/makepkg.conf  # yaourt
+DLAGENTS=('http::/usr/bin/axel -a %u -o %o')
+```
+
+### 4.安装示例
 
 以安装 ppsspp 为例，对 yaourt 的操作进行说明。
 
@@ -75,7 +83,7 @@ $ yaourt -R ppsspp   # 删除 ppsspp
 $ yaourt -Q   # 查询已安装软件包  
 ```
 
-5.为何安装 Archlinux 软件包？Ubuntu 呢？
+### 5.为何安装 Archlinux 软件包？Ubuntu 呢？
 
 Archlinux 严格遵守 FHS，文件系统目录结构非常标准，与 Fedora 兼容。同时，Archlinux、Fedora 的开发速度都非常快，理论上基本能够使两个库中的软件 ABI 兼容，但我们并不对此做任何保证（数据无价，注意备份）。
 
