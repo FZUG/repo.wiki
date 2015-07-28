@@ -29,7 +29,7 @@ RootDir = /opt/arch/         # Very important!!!
 DBPath = /var/lib/pacman/
 LogFile = /var/log/pacman.log
 
-# Add Archlinux's Core、Community、Multilib、Extra repository info
+# Add Archlinux's Core、Community、Multilib、Extra、Archlinuxcn repository info
 [core]
 SigLevel = Optional TrustedOnly
 Include = /etc/pacman.d/mirrorlist
@@ -49,6 +49,10 @@ Include = /etc/pacman.d/mirrorlist
 [archlinuxfr]
 SigLevel = Optional TrustedOnly
 Server = http://repo.archlinux.fr/$arch
+
+[archlinuxcn]
+SigLevel = Optional TrustedOnly
+Server = http://repo.archlinuxcn.org/$arch
 ```
 
 sync repository：
