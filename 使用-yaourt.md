@@ -29,7 +29,7 @@ RootDir = /opt/arch/         # 包安装的根目录，重要！！！
 DBPath = /var/lib/pacman/
 LogFile = /var/log/pacman.log
 
-# 添加 Archlinux 的 Core、Community、Multilib、Extra 源信息
+# 添加 Archlinux 的 Core、Community、Multilib、Extra、Archlinuxcn 源信息
 [core]
 SigLevel = Optional TrustedOnly
 Include = /etc/pacman.d/mirrorlist
@@ -49,6 +49,10 @@ Include = /etc/pacman.d/mirrorlist
 [archlinuxfr]
 SigLevel = Optional TrustedOnly
 Server = http://repo.archlinux.fr/$arch
+
+[archlinuxcn]
+SigLevel = Optional TrustedOnly
+Server = http://repo.archlinuxcn.org/$arch
 ```
 
 同步源信息：
