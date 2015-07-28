@@ -55,8 +55,16 @@ SigLevel = Optional TrustedOnly
 Server = http://repo.archlinuxcn.org/$arch
 ```
 
-sync repository：
+sync repository:
 `$ pacman -Sy`
+
+using an external download tool:
+```
+# vim /etc/pacman.conf  # pacman
+XferCommand = /usr/bin/axel -a %u -o %o
+# vim /etc/makepkg.conf  # yaourt
+DLAGENTS=('http::/usr/bin/axel -a %u -o %o')
+```
 
 ### 3.Install packages
 
