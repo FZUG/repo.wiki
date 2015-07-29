@@ -25,7 +25,7 @@ Yaourt 是一款基于 Pacman 的 Archlinux 包管理工具，采用 Bash 编写
 ```
 $ vim /etc/pacman.conf
 [options]
-RootDir = /opt/arch/         # 包安装的根目录，重要！！！
+RootDir = /opt/arch/         # 包安装的根目录，需手动创建，重要！！！
 DBPath = /var/lib/pacman/
 LogFile = /var/log/pacman.log
 
