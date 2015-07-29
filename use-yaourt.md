@@ -74,11 +74,21 @@ For example, we will be install ppsspp.
 $ yaourt -Sdd ppsspp  # skip all dependency version checks
 $ yaourt -Qi ppsspp   # view package information, if the lack of dependency, you should use of DNF for installation
 $ yaourt-link -s ppsspp  # The related files symbolic links to the system
+ link to: /usr/bin/ppsspp
+ link to: /usr/share/applications/ppsspp.desktop
+ link to: /usr/share/man/man1/ppsspp.1.gz
+ link to: /usr/share/pixmaps/ppsspp.svg
+Operating finish: community/ppsspp 1.0.1-3
 ```
 
 remove ppsspp.
 ```
 $ yaourt-link -r ppsspp  # remove symbolic links in system
+ remove link: /usr/bin/ppsspp
+ remove link: /usr/share/applications/ppsspp.desktop
+ remove link: /usr/share/man/man1/ppsspp.1.gz
+ remove link: /usr/share/pixmaps/ppsspp.svg
+Operating finish: community/ppsspp 1.0.1-3
 $ yaourt -R ppsspp   # remove ppsspp
 $ yaourt -Q   # query installed packages
 ```
@@ -88,7 +98,11 @@ Q: Why Archlinux's package? Why not Ubuntu?
 
 A: Archlinux strictly abide by the FHS, the file system directory structure is very standard, compatible with Fedora. At the same time, Archlinux and Fedora's development speed is very fast ,the compatibility between them is not guaranteed, these things may eat all of the cheese in your house.YMMV.
 
-Happy Hacking! 
+Q: How to solve the dependency issues?
+
+A: First, you need execution `ldd` command for you software. You will be see "`libXXX.so.X => no fonund`". Then, you need use `DNF` found this library (Ex, `dnf provides */libXXX.so.X`). Finally, install these packages. If `DNF` did not find the package, you will be use `pacman/yaourt` query dependent (`yaourt -Qi ppsspp`) and install it (`yaourt ffmpeg`). Finally, use `yaourt-link` link to the system (`yaourt-link -s ffmpeg`). The `yaourt-link` does **not overwrite** existing files. (Docker may be a better solution)
+
+Happy Hacking! :_)
 
 
 [1] https://wiki.archlinux.org/index.php/Yaourt
