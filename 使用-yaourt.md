@@ -74,17 +74,33 @@ DLAGENTS=('http::/usr/bin/axel -a %u -o %o')
 $ yaourt -Sdd ppsspp  # 跳过所有依赖检查，并安装 ppsspp
 $ yaourt -Qi ppsspp   # 查询软件包信息/依赖，如本机缺少相关依赖，使用 dnf 进行安装
 $ yaourt-link -s ppsspp  # 将隔离环境中的包软链接至系统
+ link to: /usr/bin/ppsspp
+ link to: /usr/share/applications/ppsspp.desktop
+ link to: /usr/share/man/man1/ppsspp.1.gz
+ link to: /usr/share/pixmaps/ppsspp.svg
+Operating finish: community/ppsspp 1.0.1-3
 ```
 
 删除 ppsspp。
 ```
 $ yaourt-link -r ppsspp  # 删除系统中的软链接
+ remove link: /usr/bin/ppsspp
+ remove link: /usr/share/applications/ppsspp.desktop
+ remove link: /usr/share/man/man1/ppsspp.1.gz
+ remove link: /usr/share/pixmaps/ppsspp.svg
+Operating finish: community/ppsspp 1.0.1-3
 $ yaourt -R ppsspp   # 删除 ppsspp
 $ yaourt -Q   # 查询已安装软件包  
 ```
 
-### 5.为何安装 Archlinux 软件包？Ubuntu 呢？
+### 5.FAQ
 
-Archlinux 严格遵守 FHS，文件系统目录结构非常标准，与 Fedora 兼容。同时，Archlinux、Fedora 的开发速度都非常快，理论上基本能够使两个库中的软件 ABI 兼容，但我们并不对此做任何保证（数据无价，注意备份）。
+Q：为何安装 Archlinux 软件包？Ubuntu 呢？
+
+A：Archlinux 严格遵守 FHS，文件系统目录结构非常标准，与 Fedora 兼容。同时，Archlinux、Fedora 的开发速度都非常快，理论上基本能够使两个库中的软件 ABI 兼容，但我们并不对此做任何保证（数据无价，注意备份）。
+
+Q：如何解决依赖问题？
+
+A：首先，使用 `ldd` 命令查看程序所需运行库。你可能会看到 "`libXXX.so.X => no fonund`"。接下来，使用 `DNF` 查找哪些包提供这些库 (例如，`dnf provides */libXXX.so.X`)。最后，安装这些包即可。有时，Fedora 可能未提供程序运行所需的库。此时，使用 `pacman/yaourt` 查询依赖包 (`yaourt -Qi ppsspp`) 并安装依赖包 (`yaourt ffmpeg`)。最后，使用 `yaourt-link` 将运行库链接至系统 (`yaourt-link -s ffmpeg`)。`yaourt-link` 不会覆盖系统中已存在的文件。 (当然，还有其他解决方案，比如 Docker)
 
 现在，翻翻 AUR 看看有什么好玩的软件吧。
