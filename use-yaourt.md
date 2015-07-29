@@ -25,7 +25,7 @@ Configuration for pacman:
 ```
 $ vim /etc/pacman.conf
 [options]
-RootDir = /opt/arch/         # Very important!!!
+RootDir = /opt/arch/         # Very important!!! You should create this directory.
 DBPath = /var/lib/pacman/
 LogFile = /var/log/pacman.log
 
