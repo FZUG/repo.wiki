@@ -26,7 +26,7 @@ Configuration for pacman:
 $ vim /etc/pacman.conf
 [options]
 RootDir = /opt/arch/         # Very important!!! You should create this directory.
-DBPath = /var/lib/pacman/
+DBPath = /opt/arch/var/lib/pacman/    # Database Path
 LogFile = /var/log/pacman.log
 
 # Add Archlinux's Core、Community、Multilib、Extra、Archlinuxcn repository info
@@ -91,6 +91,28 @@ $ yaourt-link -r ppsspp  # remove symbolic links in system
 Operating finish: community/ppsspp 1.0.1-3
 $ yaourt -R ppsspp   # remove ppsspp
 $ yaourt -Q   # query installed packages
+```
+
+### 4.Management multi environments
+
+Sometime, You want to install different packages in different environments. Use yaourt-link to facilitate management.
+```
+$ yaourt-link -q  # list all of the domain's config
+default
+Current: pacman.conf -> /etc/pacman.d/multiconf/default
+$ cp /etc/pacman.d/multiconf/default /etc/pacman.d/multiconf/arch1
+$ vim /etc/pacman.d/multiconf/arch1
+RootDir = /opt/arch1/                 # Very important!!!
+DBPath = /opt/arch1/var/lib/pacman/   # Database Path
+$ yaourt-link -q                      # list again
+arch1  default
+Current: pacman.conf -> /etc/pacman.d/multiconf/default
+$ yaourt-link -S arch1         # switch to arch1
+$ yaourt -Sy                   # sync repository
+$ yaourt -Sdd bash; yaourt -Q
+core/bash 4.3.039-1 (base)
+$ yaourt-link -S default; yaourt -Q  # switch to default
+community/ppsspp 1.0.1-3
 ```
 
 ### FAQ:
