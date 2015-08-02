@@ -26,7 +26,7 @@ Yaourt 是一款基于 Pacman 的 Archlinux 包管理工具，采用 Bash 编写
 $ vim /etc/pacman.conf
 [options]
 RootDir = /opt/arch/         # 包安装的根目录，需手动创建，重要！！！
-DBPath = /var/lib/pacman/
+DBPath = /opt/arch/var/lib/pacman/  # 在该环境中存储包信息
 LogFile = /var/log/pacman.log
 
 # 添加 Archlinux 的 Core、Community、Multilib、Extra、Archlinuxcn 源信息
@@ -93,7 +93,29 @@ $ yaourt -R ppsspp   # 删除 ppsspp
 $ yaourt -Q   # 查询已安装软件包  
 ```
 
-### 5.FAQ
+### 5.管理多个环境
+
+有时，你可能需要在不同环境中安装不同包。使用 yaourt-link 即可方便管理。
+```
+$ yaourt-link -q  # 查看所有域配置
+default
+Current: pacman.conf -> /etc/pacman.d/multiconf/default
+$ cp /etc/pacman.d/multiconf/default /etc/pacman.d/multiconf/arch1
+$ vim /etc/pacman.d/multiconf/arch1
+RootDir = /opt/arch1/         # 包安装的根目录，需手动创建，重要！！！
+DBPath = /opt/arch1/var/lib/pacman/  # 在该环境中存储包信息
+$ yaourt-link -q  # 再次查看域配置
+arch1  default
+Current: pacman.conf -> /etc/pacman.d/multiconf/default
+$ yaourt-link -S arch1  # 切换至 arch1 域
+$ yaourt -Sy   # 同步源信息
+$ yaourt -Sdd bash; yaourt -Q
+core/bash 4.3.039-1 (base)
+$ yaourt-link -S default; yaourt -Q  # 切换至 default 域
+community/ppsspp 1.0.1-3
+```
+
+### 6.FAQ
 
 Q：为何安装 Archlinux 软件包？Ubuntu 呢？
 
