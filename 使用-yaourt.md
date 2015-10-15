@@ -28,6 +28,7 @@ $ vim /etc/pacman.conf
 RootDir = /opt/arch/         # 包安装的根目录，需手动创建，重要！！！
 DBPath = /opt/arch/var/lib/pacman/  # 在该环境中存储包信息
 LogFile = /var/log/pacman.log
+Architecture = auto
 
 # 添加 Archlinux 的 Core、Community、Multilib、Extra、Archlinuxcn 源信息
 [core]
