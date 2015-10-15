@@ -28,6 +28,7 @@ $ vim /etc/pacman.conf
 RootDir = /opt/arch/         # Very important!!! You should create this directory.
 DBPath = /opt/arch/var/lib/pacman/    # Database Path
 LogFile = /var/log/pacman.log
+Architecture = auto
 
 # Add Archlinux's Core、Community、Multilib、Extra、Archlinuxcn repository info
 [core]
