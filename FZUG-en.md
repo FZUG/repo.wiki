@@ -1,29 +1,38 @@
 # Installation Guide
 
-1.Add FZUG repository
+## Note:
 
-`$ dnf config-manager --add-repo=http://repo.fdzh.org/FZUG/FZUG.repo` (For Fedora 22+)
+Some applications depend on applications in the rpmfusion repository. To install them, you need to first [add the rpmfusion repository](http://hack.fdzh.org/item?id=594) on your own.
 
-Or `$ dnf install http://repo.fdzh.org/FZUG/free/23/x86_64/fzug-release-23-0.1.noarch.rpm`
+## 1.Add FZUG repository
+### Fedora 22+
+    # dnf config-manager --add-repo=http://repo.fdzh.org/FZUG/FZUG.repo
 
-Or `$ wget http://repo.fdzh.org/FZUG/FZUG.repo -P /etc/yum.repos.d/` 
+Or
 
+    # dnf install http://repo.fdzh.org/FZUG/free/23/x86_64/fzug-release-23-0.1.noarch.rpm
 
-2.Install Software   
+Or
 
-`$ dnf install [PackageName]`(For Fedora 22+)
-
-`$ yum install [PackageName]`
-
-
-3.Package list   
-
-`$ dnf list --disablerepo=* --enablerepo=FZUG`(For Fedora 22+)
-
->Note:
-Some software requires rpmfusion repository, [add their own](http://hack.fdzh.org/item?id=594).
+    # wget http://repo.fdzh.org/FZUG/FZUG.repo -P /etc/yum.repos.d/
 
 
-Feedback
--
+## 2.Install Software   
+### Fedora 22+
+
+    # dnf install [PackageName]
+
+### Fedora 21
+
+    # yum install [PackageName]
+
+## 3.Package list   
+
+### Fedora 22+
+
+    $ dnf list --disablerepo=* --enablerepo=FZUG
+
+
+## Feedback
+
 https://github.com/FZUG/repo/issues/new
