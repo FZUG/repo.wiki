@@ -1,6 +1,6 @@
 # Installation Guide
 
-## Note:
+## Note
 
 Some applications depend on applications in the rpmfusion repository. To install them, you need to first [add the rpmfusion repository](http://hack.fdzh.org/item?id=594) on your own.
 
