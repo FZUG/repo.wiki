@@ -30,8 +30,7 @@ Or
 
 ### Fedora 22+
 
-    $ dnf list --disablerepo=* --enablerepo=FZUG
-
+    $ dnf list --disablerepo=* --enablerepo=fzug-free --enablerepo=fzug-nonfree | grep -i fzug
 
 ## Feedback
 
