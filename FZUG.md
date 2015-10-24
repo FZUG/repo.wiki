@@ -32,7 +32,10 @@
 
 ## 3.查看软件包列表   
 
-    $ dnf list --disablerepo=* --enablerepo=FZUG`(For Fedora 22+)
+### Fedora 22+
+
+    $ dnf list --disablerepo=* --enablerepo=fzug-free --enablerepo=fzug-nonfree | grep -i fzug
 
 ## 反馈问题/建议
+
 https://github.com/FZUG/repo/issues/new
