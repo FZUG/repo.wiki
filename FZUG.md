@@ -1,28 +1,38 @@
 # 安装指南
 
-1.添加 FZUG 源
+## 注意事项
 
-`$ dnf config-manager --add-repo=http://repo.fdzh.org/FZUG/FZUG.repo` (For Fedora 22+)
+一些软件依赖 rpmfusion 源，请事先[自行添加](http://hack.fdzh.org/item?id=594)。
 
-或 `$ dnf install http://repo.fdzh.org/FZUG/free/23/x86_64/fzug-release-23-0.1.noarch.rpm`
+## 1.添加 FZUG 源
 
-或 `$ wget http://repo.fdzh.org/FZUG/FZUG.repo -P /etc/yum.repos.d/` 
+### Fedora 22+
 
+    # dnf config-manager --add-repo=http://repo.fdzh.org/FZUG/FZUG.repo
 
-2.安装软件   
+或
 
-`$ dnf install [PackageName]`(For Fedora 22+)
+    # dnf install http://repo.fdzh.org/FZUG/free/23/x86_64/fzug-release-23-0.1.noarch.rpm
 
-`$ yum install [PackageName]`
+或
 
-
-3.查看软件包列表   
-
-`$ dnf list --disablerepo=* --enablerepo=FZUG`(For Fedora 22+)
-
->注：
-一些软件依赖 rpmfusion 源，请[自行添加](http://hack.fdzh.org/item?id=594)。
+    # wget http://repo.fdzh.org/FZUG/FZUG.repo -P /etc/yum.repos.d/` 
 
 
-# 反馈问题/建议
+## 2.安装软件   
+
+### Fedora 22+
+
+    # dnf install [PackageName]
+
+### Fedora 21
+
+    # yum install [PackageName]
+
+
+## 3.查看软件包列表   
+
+    $ dnf list --disablerepo=* --enablerepo=FZUG`(For Fedora 22+)
+
+## 反馈问题/建议
 https://github.com/FZUG/repo/issues/new
