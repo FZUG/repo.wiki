@@ -4,6 +4,8 @@
 
 [Fedora 中使用 yaourt](https://github.com/FZUG/repo/wiki/%E4%BD%BF%E7%94%A8-yaourt)
 
+[安装 Oracle JDK](https://github.com/FZUG/repo/wiki/%E5%AE%89%E8%A3%85-Oracle-JDK)
+
 ___
 
 [Add FZUG repository](https://github.com/FZUG/repo/wiki/FZUG-en) (For Fedora Only)
@@ -11,3 +13,5 @@ ___
 [Installation Chrome](https://github.com/FZUG/repo/wiki/chrome-en) (For Linux/Windows/OS X)
 
 [Use yaourt in Fedora](https://github.com/FZUG/repo/wiki/use-yaourt)
+
+[Install Oracle JDK](https://github.com/FZUG/repo/wiki/Install-Oracle-JDK)
