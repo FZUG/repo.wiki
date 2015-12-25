@@ -81,6 +81,29 @@ $ vim ~/.config/lxsession/LXDE/desktop.conf
  window_manager=compiz-lxde-emerald  # 修改为
 ```
 
+#### 6. GTK/Qt 程序无法切换输入法
+
+如果遇到无法切换输入法，则检查 [Fcitx 环境变量](https://wiki.archlinux.org/index.php/Fcitx_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87)#.E9.9D.9E.E6.A1.8C.E9.9D.A2.E7.8E.AF.E5.A2.83) 是否已正确设置。
+```
+$ env | grep fcitx
+GTK_IM_MODULE=fcitx
+QT4_IM_MODULE=fcitx
+QT_IM_MODULE=fcitx
+XMODIFIERS=@im=fcitx
+```
+
+对于兼容 XDG 的桌面环境，Fcitx 环境变量应由 imsettings 通过 `/etc/X11/xinit/xinputrc` 配置。
+```
+$ ll /etc/X11/xinit/xinputrc
+/etc/X11/xinit/xinputrc -> /etc/alternatives/xinputrc
+```
+
+### 故障排除
+
+- imsettings：根据 `~/.cache/imsettings/log` 日志排查错误
+- Fcitx：运行 `fcitx-diagnose` 排查 Fcitx 错误
+- Sogou：运行 `sogou-diag` 收集诊断信息
+
 ### 参考
 
 - [ArchWiki - Fcitx](https://wiki.archlinux.org/index.php/Fcitx_%28%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%29)
