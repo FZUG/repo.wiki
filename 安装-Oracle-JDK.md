@@ -1,10 +1,23 @@
-学习 Android, Java 开发的同学，肯定都配置过 Oracle JDK 开发环境。许多网上的教程，都建议在 /etc/profile 添加环境变量。但非登陆 Shell 不读取该配置，导致系统无法找到 JDK。
+学习 Android, Java 开发的同学，肯定都配置过 Oracle JDK 开发环境。许多网上的教程，都建议在 `/etc/profile` 添加环境变量。但非登陆 Shell (即虚拟终端) 不读取该配置，导致系统无法找到 JDK。
 
-现在，社区源添加了 oracle-jdk 安装包，从此无需再配置烦人的环境变量了。
+现在，社区源添加了 `oracle-jdk` 安装包，从此无需再配置烦人的环境变量了。
 
 ```
 $ sudo dnf install oracle-jdk
 ```
 
 该包在安装时，从 Oracle 官网下载 JDK。  
-/etc/sysconfig/oracle-jdk 是 JDK 环境变量配置文件，~/.bashrc 包含载入环境变量配置的脚本。
+
+### 配置环境变量
+`/etc/sysconfig/oracle-jdk` 是 JDK 环境变量配置文件，可以添加多个 JDK 版本，方便切换。   
+该环境变量优先于使用 `alternative` 配置的 OpenJDK。  
+
+只需在 `~/.bashrc` 或 `~/.bash_profile` 添加以下命令即可：
+```
+# JDK variables
+test -f /etc/sysconfig/oracle-jdk && . /etc/sysconfig/oracle-jdk ||:
+```
+
+官方 Wiki 建议将用户自定环境变量添加到 `~/.bash_profile`，它仅在启动交互式**登陆** Shell（登陆系统）时载入。   
+如果将环境变量添加到 `~/.bashrc`，则每次打开一个虚拟终端都将载入该配置，因为所有交互式 Shell 都载入 `~/.bashrc`。   
+`/etc/sysconfig/oracle-jdk` 已做限制，写入 `~/.bashrc` 不会造成重复定义环境变量，导致变量嵌套的问题。
