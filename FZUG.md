@@ -38,4 +38,4 @@
 
 ## 反馈问题/建议
 
-https://github.com/FZUG/repo/issues/new
+[点我汇报问题](https://github.com/FZUG/repo/issues/new)
