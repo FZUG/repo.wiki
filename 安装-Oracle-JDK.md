@@ -10,9 +10,9 @@ $ sudo dnf install oracle-jdk8 oracle-jdk7
 
 安装后，有两种方法进行配置。
 
-### 配置环境变量
+### 读取环境变量配置文件
 `/etc/sysconfig/oracle-jdk` 是 JDK 环境变量配置文件，可以添加多个 JDK 版本，方便切换。   
-该环境变量优先于使用 `alternatives` 配置的 OpenJDK。  
+该方法适合单用户系统或者普通用户没有修改系统配置文件的情形。
 
 只需在 `~/.bashrc` 或 `~/.bash_profile` 添加以下命令即可：
 ```
@@ -25,7 +25,7 @@ test -f /etc/sysconfig/oracle-jdk && . /etc/sysconfig/oracle-jdk ||:
 `/etc/sysconfig/oracle-jdk` 已做限制，写入 `~/.bashrc` 不会造成重复定义环境变量，导致变量嵌套的问题。
 
 ### alternatives 切换 JDK
-使用 alternatives 可以更优雅的切换 JDK，而无需设置环境变量。
+使用 alternatives 可以修改系统级默认的 JDK，该方法无需设置环境变量，但需要 root 权限，更适合系统全局修改。
 ```
 $ sudo alternatives --config javac  # 切换 jdk
 *  1  /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.65-15.b17.fc23.x86_64/bin/javac
