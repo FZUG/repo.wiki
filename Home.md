@@ -4,6 +4,7 @@
 - [安装 Chrome](https://github.com/FZUG/repo/wiki/chrome) (For Linux/Windows/OS X)
 - [Fedora 中使用 yaourt](https://github.com/FZUG/repo/wiki/%E4%BD%BF%E7%94%A8-yaourt)
 - [安装 Oracle JDK](https://github.com/FZUG/repo/wiki/%E5%AE%89%E8%A3%85-Oracle-JDK)
+- [[Sogou-Pinyin-常见问题|Sogou-Pinyin-常见问题]]
 
 ## English Guide
 
