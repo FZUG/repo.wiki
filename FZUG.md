@@ -2,7 +2,7 @@
 
 ## 注意事项
 
-一些软件依赖 rpmfusion 源，请事先[自行添加](http://hack.fdzh.org/item?id=594)。
+一些软件依赖 rpmfusion 源，请事先[自行添加](http://rpmfusion.org/Configuration)。
 
 ## 1.添加 FZUG 源
 
