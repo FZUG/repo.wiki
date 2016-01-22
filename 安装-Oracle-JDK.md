@@ -1,4 +1,4 @@
-学习 Android, Java 开发的同学，肯定都配置过 Oracle JDK 开发环境。许多网上的教程，都建议在 `/etc/profile` 添加环境变量。但 Fedora 下虚拟终端 gnome-terminal 默认不是登陆 Shell（可在配置中修改），不读取该配置文件，导致系统无法找到 JDK。
+在配置 Oracle JDK 开发环境时，许多网络教程都建议在 `/etc/profile` 添加环境变量。但 Fedora 下虚拟终端 gnome-terminal 默认不是登陆 Shell（可在配置中修改），不读取该配置文件，导致系统无法找到 JDK。
 
 现在，社区源添加了 `oracle-jdk` 安装包，所需配置大大简化。
 
