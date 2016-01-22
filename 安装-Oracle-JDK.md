@@ -1,12 +1,14 @@
-学习 Android, Java 开发的同学，肯定都配置过 Oracle JDK 开发环境。许多网上的教程，都建议在 `/etc/profile` 添加环境变量。但非登陆 Shell (即虚拟终端) 不读取该配置，导致系统无法找到 JDK。
+学习 Android, Java 开发的同学，肯定都配置过 Oracle JDK 开发环境。许多网上的教程，都建议在 `/etc/profile` 添加环境变量。但 Fedora 下虚拟终端 gnome-terminal 默认不是登陆 Shell（可在配置中修改），不读取该配置文件，导致系统无法找到 JDK。
 
-现在，社区源添加了 `oracle-jdk` 安装包，从此无需再配置烦人的环境变量了。
+现在，社区源添加了 `oracle-jdk` 安装包，所需配置大大简化。
 
 ```
 $ sudo dnf install oracle-jdk8 oracle-jdk7
 ```
 
-该包在安装时，从 Oracle 官网下载 JDK。  
+该包在安装时，从 Oracle 官网下载 JDK。
+
+安装后，有两种方法进行配置。
 
 ### 配置环境变量
 `/etc/sysconfig/oracle-jdk` 是 JDK 环境变量配置文件，可以添加多个 JDK 版本，方便切换。   
