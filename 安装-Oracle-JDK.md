@@ -1,4 +1,4 @@
-在配置 Oracle JDK 开发环境时，许多网络教程都建议在 `/etc/profile` 添加环境变量。但 Fedora 下虚拟终端 gnome-terminal 默认不是登陆 Shell（可在配置中修改），不读取该配置文件，导致系统无法找到 JDK。
+在配置 Oracle JDK 开发环境时，许多网络教程都建议在 `/etc/profile` 添加环境变量。但 Fedora 下虚拟终端 gnome-terminal 默认不是**登录 Shell**（可在配置中修改），不读取该配置文件，导致系统无法找到 JDK。
 
 现在，社区源添加了 `oracle-jdk` 安装包，所需配置大大简化。
 
@@ -20,11 +20,11 @@ $ sudo dnf install oracle-jdk8 oracle-jdk7
 test -f /etc/sysconfig/oracle-jdk && . /etc/sysconfig/oracle-jdk ||:
 ```
 
-官方 Wiki 建议将用户自定环境变量添加到 `~/.bash_profile`，它仅在启动交互式**登陆** Shell（登陆系统）时载入。   
+官方 Wiki 建议将用户自定环境变量添加到 `~/.bash_profile`，它仅在启动交互式**登录 Shell**时载入。   
 如果将环境变量添加到 `~/.bashrc`，则每次打开一个虚拟终端都将载入该配置，因为所有交互式 Shell 都载入 `~/.bashrc`。   
 `/etc/sysconfig/oracle-jdk` 已做限制，写入 `~/.bashrc` 不会造成重复定义环境变量，导致变量嵌套的问题。
 
-### alternatives 切换 JDK
+### alternatives 机制切换 JDK
 使用 alternatives 可以修改系统级默认的 JDK，该方法无需设置环境变量，但需要 root 权限，更适合系统全局修改。
 ```
 $ sudo alternatives --config javac  # 切换 jdk
