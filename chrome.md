@@ -12,9 +12,9 @@ $ wget http://repo.fdzh.org/chrome/google-chrome-mirrors.repo -P /etc/zypp/repos
 
 2.安装 Chrome   
 ```
-$ dnf install google-chrome-{stable,beta,unstable}      (FOR Fedora 22+) 
-$ yum install google-chrome-{stable,beta,unstable}      (FOR RHEL/Fedora 21-) 
-$ zypper install google-chrome-{stable,beta,unstable}   (FOR openSUSE)
+$ dnf install google-chrome-{stable,beta,unstable}      (Fedora 22+) 
+$ yum install google-chrome-{stable,beta,unstable}      (RHEL/Fedora 21-) 
+$ zypper install google-chrome-{stable,beta,unstable}   (openSUSE)
 ```
 
 
@@ -42,7 +42,7 @@ $ zypper install google-chrome-{stable,beta,unstable}   (FOR openSUSE)
 ## Andorid
 
 访问 http://apps.evozi.com/apk-downloader/?id=com.android.chrome 
-点击 Generate 后点击 Click here 按钮下载最新版离线安装包
+点击 Generate 后点击 `Click here` 按钮下载最新版离线安装包
 
 # 反馈
 https://github.com/FZUG/repo/issues
