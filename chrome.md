@@ -44,5 +44,9 @@ $ zypper install google-chrome-{stable,beta,unstable}   (openSUSE)
 访问 http://apps.evozi.com/apk-downloader/?id=com.android.chrome 
 点击 Generate 后点击 `Click here` 按钮下载最新版离线安装包
 
+## Version API
+
+可通过 [version.csv](http://repo.fdzh.org/chrome/version.csv), [version.json](http://repo.fdzh.org/chrome/version.json) 检查 Chrome 版本。
+
 # 反馈
 https://github.com/FZUG/repo/issues
