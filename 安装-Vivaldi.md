@@ -5,8 +5,8 @@
 1.下载 vivaldi.repo 并保存
 
 ```
-$ wget http://repo.fdzh.org/vivaldi/vivaldi.repo -P /etc/yum.repos.d/   # Fedora/RHEL  
-$ wget http://repo.fdzh.org/vivaldi/vivaldi.repo -P /etc/zypp/repos.d/  # openSUSE  
+$ wget http://repo.fdzh.org/vivaldi/vivaldi.repo -P /etc/yum.repos.d/   # Fedora/RHEL
+$ wget http://repo.fdzh.org/vivaldi/vivaldi.repo -P /etc/zypp/repos.d/  # openSUSE
 或使用 zypper ar URL NAME 添加源  
 ```
 
