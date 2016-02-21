@@ -11,5 +11,6 @@
 
 - [Add FZUG repository](https://github.com/FZUG/repo/wiki/FZUG-en) (For Fedora Only)
 - [Installation Chrome](https://github.com/FZUG/repo/wiki/chrome-en) (For Linux/Windows/OS X)
+- [Installation Vivaldi](https://github.com/FZUG/repo/wiki/Install-Vivaldi) (For Linux)
 - [Use yaourt in Fedora](https://github.com/FZUG/repo/wiki/use-yaourt)
 - [Install Oracle JDK](https://github.com/FZUG/repo/wiki/Install-Oracle-JDK)
