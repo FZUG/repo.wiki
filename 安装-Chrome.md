@@ -1,6 +1,7 @@
 # 安装指南
 
 ## 版本分支介绍
+（摘自 http://gethosts.sinaapp.com/help/download.html）
 
 1. Stable Channel / 稳定版／正式版，为追求稳定的普通用户使用，更新很慢；
 
@@ -9,6 +10,7 @@
 3. Dev Channel / 开发版，主要为功能上的测试，可能存在稳定性问题，更新速度为一周一次，适合开发人员使用；
 
 4. Canary Build / 金丝雀版，2010 年 7 月加入，比开发版更不稳定，但会加入更多测试性的新功能，仅适合开发人员或追求最新版本的用户使用。Canary Build 特色是它可以独立安装，不覆盖原来的 “Google Chrome” 版本，系统中可以同时共存两个安装版本。
+
 
 ## Fedora/RHEL/openSUSE
 
