@@ -73,6 +73,7 @@ $ zypper install google-chrome-{stable,beta,unstable}   (openSUSE)
 
 更新日志：https://googlechromereleases.blogspot.com/  ([RSS订阅](https://feeds.feedburner.com/GoogleChromeReleases))   
 Chromium 源代码：https://chromium.googlesource.com/chromium/src.git   
+Chromium Packager：https://chromium.googlesource.com/chromium/src/+/master/docs/linux_chromium_packages.md   
 Chrome 开发文档：https://developer.chrome.com/extensions/autoupdate   
 ChromeOS Chroot 环境：https://github.com/dnschneid/crouton   
 
