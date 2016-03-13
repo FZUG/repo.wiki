@@ -29,6 +29,9 @@ $ yum install google-chrome-{stable,beta,unstable}      (RHEL/Fedora 21-)
 $ zypper install google-chrome-{stable,beta,unstable}   (openSUSE)
 ```
 
+注：本站会保存部分历史版本的 rpm 包。   
+其他镜像站： [mirror.pcbeta.com](http://mirror.pcbeta.com/google/rpm/), [orion.lcg.ufrj.br](http://orion.lcg.ufrj.br/RPMS/myrpms/google/), [dist.control.lth.se](http://dist.control.lth.se/public/Fedora-22/x86_64/)
+
 
 ## Debian/Ubuntu
 
