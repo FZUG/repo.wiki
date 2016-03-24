@@ -17,13 +17,13 @@ Yaourt 是一款基于 Pacman 的 Archlinux 包管理工具，采用 Bash 编写
 ### 2.安装 yaourt
 
 添加 FZUG 源后，使用以下命令进行安装：   
-`$ dnf install yaourt`
+`$ sudo dnf install yaourt`
 
 ### 3.配置 yaourt/pacman
 
 配置 pacman 在隔离的环境中安装包：
 ```
-$ vim /etc/pacman.conf
+$ sudo vim /etc/pacman.conf
 [options]
 RootDir = /opt/arch/         # 包安装的根目录，需手动创建，重要！！！
 DBPath = /opt/arch/var/lib/pacman/  # 在该环境中存储包信息
@@ -57,7 +57,7 @@ Server = http://repo.archlinuxcn.org/$arch
 ```
 
 同步源信息：
-`$ pacman -Sy`
+`$ sudo pacman -Sy`
 
 使用外部下载工具替换 wget：
 ```
@@ -72,8 +72,8 @@ DLAGENTS=('http::/usr/bin/axel -a %u -o %o')
 以安装 ppsspp 为例，对 yaourt 的操作进行说明。
 
 ```
-$ yaourt -Sdd ppsspp  # 跳过所有依赖检查，并安装 ppsspp
-$ yaourt -Qi ppsspp   # 查询软件包信息/依赖，如本机缺少相关依赖，使用 dnf 进行安装
+$ sudo yaourt -Sdd ppsspp  # 跳过所有依赖检查，并安装 ppsspp
+$ sudo yaourt -Qi ppsspp   # 查询软件包信息/依赖，如本机缺少相关依赖，使用 dnf 进行安装
 $ yaourt-link -s ppsspp  # 将隔离环境中的包软链接至系统
  link to: /usr/bin/ppsspp
  link to: /usr/share/applications/ppsspp.desktop
@@ -90,8 +90,8 @@ $ yaourt-link -r ppsspp  # 删除系统中的软链接
  remove link: /usr/share/man/man1/ppsspp.1.gz
  remove link: /usr/share/pixmaps/ppsspp.svg
 Operating finish: community/ppsspp 1.0.1-3
-$ yaourt -R ppsspp   # 删除 ppsspp
-$ yaourt -Q   # 查询已安装软件包  
+$ sudo yaourt -R ppsspp   # 删除 ppsspp
+$ sudo yaourt -Q   # 查询已安装软件包  
 ```
 
 ### 5.管理多个环境
@@ -101,16 +101,16 @@ $ yaourt -Q   # 查询已安装软件包
 $ yaourt-link -q  # 查看所有域配置
 default
 Current: pacman.conf -> /etc/pacman.d/multiconf/default
-$ cp /etc/pacman.d/multiconf/default /etc/pacman.d/multiconf/arch1
-$ vim /etc/pacman.d/multiconf/arch1
+$ sudo cp /etc/pacman.d/multiconf/default /etc/pacman.d/multiconf/arch1
+$ sudo vim /etc/pacman.d/multiconf/arch1
 RootDir = /opt/arch1/         # 包安装的根目录，需手动创建，重要！！！
 DBPath = /opt/arch1/var/lib/pacman/  # 在该环境中存储包信息
 $ yaourt-link -q  # 再次查看域配置
 arch1  default
 Current: pacman.conf -> /etc/pacman.d/multiconf/default
 $ yaourt-link -S arch1  # 切换至 arch1 域
-$ yaourt -Sy   # 同步源信息
-$ yaourt -Sdd bash; yaourt -Q
+$ sudo yaourt -Sy   # 同步源信息
+$ sudo yaourt -Sdd bash; yaourt -Q
 core/bash 4.3.039-1 (base)
 $ yaourt-link -S default; yaourt -Q  # 切换至 default 域
 community/ppsspp 1.0.1-3
