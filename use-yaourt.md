@@ -17,13 +17,13 @@ From now, Fedora users can easily use yaourt to install AUR's packages. Thx to [
 ### 1.Installation yaourt
 
 [Add FZUG repository](https://github.com/FZUG/repo/wiki/FZUG-en), then execute the following command:   
-`$ dnf install yaourt`
+`$ sudo dnf install yaourt`
 
 ### 2.Configuration
 
 Configuration for pacman:
 ```
-$ vim /etc/pacman.conf
+$ sudo vim /etc/pacman.conf
 [options]
 RootDir = /opt/arch/         # Very important!!! You should create this directory.
 DBPath = /opt/arch/var/lib/pacman/    # Database Path
@@ -57,7 +57,7 @@ Server = http://repo.archlinuxcn.org/$arch
 ```
 
 sync repository:
-`$ pacman -Sy`
+`$ sudo pacman -Sy`
 
 using an external download tool:
 ```
@@ -72,8 +72,8 @@ DLAGENTS=('http::/usr/bin/axel -a %u -o %o')
 For example, we will be install ppsspp.
 
 ```
-$ yaourt -Sdd ppsspp  # skip all dependency version checks
-$ yaourt -Qi ppsspp   # view package information, if the lack of dependency, you should use of DNF for installation
+$ sudo yaourt -Sdd ppsspp  # skip all dependency version checks
+$ sudo yaourt -Qi ppsspp   # view package information, if the lack of dependency, you should use of DNF for installation
 $ yaourt-link -s ppsspp  # The related files symbolic links to the system
  link to: /usr/bin/ppsspp
  link to: /usr/share/applications/ppsspp.desktop
@@ -90,8 +90,8 @@ $ yaourt-link -r ppsspp  # remove symbolic links in system
  remove link: /usr/share/man/man1/ppsspp.1.gz
  remove link: /usr/share/pixmaps/ppsspp.svg
 Operating finish: community/ppsspp 1.0.1-3
-$ yaourt -R ppsspp   # remove ppsspp
-$ yaourt -Q   # query installed packages
+$ sudo yaourt -R ppsspp   # remove ppsspp
+$ sudo yaourt -Q   # query installed packages
 ```
 
 ### 4.Management multi environments
@@ -101,16 +101,16 @@ Sometime, You want to install different packages in different environments. Use 
 $ yaourt-link -q  # list all of the domain's config
 default
 Current: pacman.conf -> /etc/pacman.d/multiconf/default
-$ cp /etc/pacman.d/multiconf/default /etc/pacman.d/multiconf/arch1
-$ vim /etc/pacman.d/multiconf/arch1
+$ sudo cp /etc/pacman.d/multiconf/default /etc/pacman.d/multiconf/arch1
+$ sudo vim /etc/pacman.d/multiconf/arch1
 RootDir = /opt/arch1/                 # Very important!!!
 DBPath = /opt/arch1/var/lib/pacman/   # Database Path
 $ yaourt-link -q                      # list again
 arch1  default
 Current: pacman.conf -> /etc/pacman.d/multiconf/default
 $ yaourt-link -S arch1         # switch to arch1
-$ yaourt -Sy                   # sync repository
-$ yaourt -Sdd bash; yaourt -Q
+$ sudo yaourt -Sy                   # sync repository
+$ sudo yaourt -Sdd bash; yaourt -Q
 core/bash 4.3.039-1 (base)
 $ yaourt-link -S default; yaourt -Q  # switch to default
 community/ppsspp 1.0.1-3
