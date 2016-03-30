@@ -98,6 +98,12 @@ $ ll /etc/X11/xinit/xinputrc
 /etc/X11/xinit/xinputrc -> /etc/alternatives/xinputrc
 ```
 
+#### 7. 选词框乱码
+
+如果您碰到了 [#79](https://github.com/FZUG/repo/issues/79) 的问题。可能是您启用了 "轻量界面 (`fcitx-ui-light`)" ，它会导致 `sogou-qimpanel` 不能正常显示。在 "输入法配置" -> "附加组件" 中，禁用 "轻量界面" 即可。
+
+PS: 源里的 `fcitx-cloudpinyin` 可以正常使用 Google 云拼音，有了云拼音 `libpinyin` 之类的输入法也挺好，内存占用低。
+
 ### 故障排除
 
 - imsettings：根据 `~/.cache/imsettings/log` 日志排查错误
