@@ -1,7 +1,7 @@
 Fedora 24 Beta 已于 2016年 5月 10日发布。该版本更新 glibc 至 2.23，更新编译器至 GCC 6，更新 GNOME 3.20，并包含许多安全更新和 Bug 修复。喜欢使用新版本的用户，可以使用以下方式升级系统。
 
 ## 使用 DNF system upgrade 插件升级
-```
+```bash
 $ sudo dnf update --refresh  # 更新系统
 $ sudo dnf install dnf-plugin-system-upgrade  # 安装插件
 $ sudo dnf system-upgrade download --refresh --releasever=[23|24|rawhide]  # 下载包
@@ -12,12 +12,12 @@ $ sudo dnf system-upgrade reboot  # 重启执行升级操作
 ### 升级后操作
 - 更新系统配置文件：  
 更新后，RPM将备份配置文件。搜索 `.rpmnew`(新配置) `.rpmsave`(旧配置)，根据需要进行修改。或使用 `rpmconf` 工具进行处理。
-```
+```bash
 $ sudo rpmconf -a
 ```
 
 - 清理旧软件包：
-```
+```bash
 $ sudo dnf repoquery --unsatisfied  # 列出依赖问题的包，可以酌情删除这些包
 $ sudo dnf repoquery --duplicated   # 列出重复的包，一般的包不会有重复存在
 $ sudo dnf list extras  # 列出已从源中删除的包，可能包含第三方源的包
@@ -30,27 +30,27 @@ $ sudo dnf autoremove   # 删除不需要的包
 
 - 重建RPM数据库：  
 如果您使用RPM/DNF工具时出现警告，可能需要重建RPM数据库。
-```
+```bash
 $ sudo rpm --rebuilddb
 ```
 
 - 使用 `distro-sync` 解决依赖问题：   
 `system upgrade` 工具默认使用 `distro-sync` 升级系统。如果您的系统有些未升级的包有依赖问题，可手动执行 `distro-sync`。这会同步源的软件包（某些包会降级）。
-```
+```bash
 $ sudo dnf distro-sync
 $ sudo dnf distro-sync --allowerasing  # 允许删除依赖损坏的包，务必进行确认
 ```
 
 - 重新标记 SELinux 标签：   
 如果某些行为被禁止并收到 SELinux 警告，可能有些文件标签不正确。
-```
+```bash
 $ sudo touch /.autorelabel
 $ reboot
 ```
 
 ## 手动升级
 ### 升级至 fc24
-```
+```bash
 # systemctl isolate multi-user.target  # 切换至 TUI
 # dnf upgrade
 # dnf clean all
@@ -61,7 +61,7 @@ $ reboot
 建议清理 `/var/cache/yum`, `/var/cache/dnf`, `/var/cache/mock`, `/var/lib/mock` 等目录。
 
 ### 升级至 Rawhide
-```
+```bash
 # dnf upgrade
 # dnf install dnf-plugins-core fedora-repos-rawhide
 # dnf config-manager --set-disabled fedora updates updates-testing
