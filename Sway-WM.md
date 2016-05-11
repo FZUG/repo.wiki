@@ -122,6 +122,12 @@ bar {
 # include ~/.config/sway/`hostname`/*
 ```
 
+## 建议配合以下软件一起使用：
+- `dmenu` - 一种 application lancher 工具
+- `rxvt-unicode` - 比较适用于平铺窗口管理器的终端
+- `ImageMagick` - swaygrab 依赖它进行屏幕截图
+- `ffmpeg` - swaygrab 依赖它进行屏幕录像
+
 ## 参考：
 - [体验 sway](https://gyz.io/2016/05/05/wayland-sway-review/)
 - [i3用户手册](http://i3wm.org/docs/userguide.html)
