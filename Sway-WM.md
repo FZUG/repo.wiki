@@ -1,5 +1,5 @@
 ## 简介
-[Sway, SirCmpwn's Wayland](https://github.com/SirCmpwn/sway/) 是一款支持 Wayland 的 Window Manager，配置文件与 i3 兼容。可能是因为 Wayland 的原因，Sway 提供工具代替了我在 `bspwm` 时用到的 `xrandr` （用于设置屏幕显示（开/关显示屏，设置显示屏显示的位置））和 `feh` （设置桌面壁纸，查看图片）。跟 `bspwm` 比起来，`Sway` 调整浮动窗口的位置和大小比 `bspwm` 更方便，直接 `$mod` + 鼠标左/右键即可。
+[Sway, SirCmpwn's Wayland](https://github.com/SirCmpwn/sway/) 是一款支持 Wayland 的 Window Manager，配置文件与 i3 兼容。可能是因为 Wayland 的原因，Sway 提供工具代替了我在 `bspwm` 时用到的 `xrandr` （用于设置屏幕显示（开/关显示屏，设置显示屏显示的位置））和 `feh` （设置桌面壁纸，查看图片）。跟 `bspwm` 比起来，`Sway` 调整浮动窗口的位置和大小比 `bspwm` 更方便，直接 `$mod` + 鼠标左/右键即可。(部分摘自 [体验 Sway](https://gyz.io/2016/05/05/wayland-sway-review/))
 
 ## 配置文件
 - `~/.config/sway/config`
