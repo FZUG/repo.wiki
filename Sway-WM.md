@@ -129,7 +129,9 @@ bar {
 - `ffmpeg` - swaygrab 依赖它进行屏幕录像
 
 ## 参考：
-- [体验 sway](https://gyz.io/2016/05/05/wayland-sway-review/)
-- [i3用户手册](http://i3wm.org/docs/userguide.html)
-- [i3_archwiki](https://wiki.archlinux.org/index.php/I3_%28简体中文%29)
-- [i3_deepinwiki](https://wiki.deepin.org/?title=I3)
+- [体验 Sway](https://gyz.io/2016/05/05/wayland-sway-review/)
+- [Sway Wiki](https://github.com/SirCmpwn/sway/wiki)
+- [Sway ArchWiki](https://wiki.archlinux.org/index.php/Sway)
+- [i3 用户手册](http://i3wm.org/docs/userguide.html)
+- [i3 ArchWiki](https://wiki.archlinux.org/index.php/I3_%28简体中文%29)
+- [i3 DeepinWiki](https://wiki.deepin.org/?title=I3)
