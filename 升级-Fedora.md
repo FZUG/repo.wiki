@@ -55,7 +55,7 @@ $ reboot
 # dnf upgrade
 # dnf clean all
 # dnf distro-sync --releasever=24 --setopt=deltarpm=false \
-  --disablerepo=* --enablerepo=fedora --enablerepo=updates --nogpgcheck
+  --disablerepo=\* --enablerepo=fedora --enablerepo=updates --nogpgcheck
 # touch /.autorelabel
 ```
 建议清理 `/var/cache/yum`, `/var/cache/dnf`, `/var/cache/mock`, `/var/lib/mock` 等目录。
