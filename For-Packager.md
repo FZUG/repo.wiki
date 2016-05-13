@@ -8,12 +8,25 @@ $ sudo usermod -a -G mock <用户名>  # 将您的账户加入 mock 组
 $ git clone https://github.com/FZUG/repo/
 ```
 
+### 修改 mock 配置
+mock 编译成功后，会执行 `createrepo` 为 `output/<release>/<arch>` 创建源数据。因此，需要将该本地源添加至 mock 配置。
+
+```
+$ sudo vim /etc/mock/fedora-24-x86_64-rpmfusion.cfg
+[local]
+name=local
+baseurl=file:///<git 库路径>/repo/output/24/x86_64/
+enabled=1
+gpgcheck=0
+```
+
 ## 执行打包
 
 ```
 $ cd repo
 $ ./repos/cibuild.py -a x86_64 -r 24 --mock-opts '--no-cleanup-after --no-clean' rpms/atom/atom.spec
 $ find -name "*.spec" | xargs ./repos/cibuild.py -a x86_64 -r 24 --mock-opts '--no-cleanup-after --no-clean'
+$ tailf output/24/x86_64/*.log  # 查看编译日志
 ```
 
 RPM 包将保存至 `output` 目录，您也可以使用 `-o` 选项设置输出目录。其他选项请执行 `./repos/cibuild.py -h` 查看。
