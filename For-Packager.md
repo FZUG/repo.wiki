@@ -24,8 +24,8 @@ gpgcheck=0
 
 ```
 $ cd repo
-$ ./repos/cibuild.py -a x86_64 -r 24 --mock-opts '--no-cleanup-after --no-clean' rpms/atom/atom.spec
-$ find -name "*.spec" | xargs ./repos/cibuild.py -a x86_64 -r 24 --mock-opts '--no-cleanup-after --no-clean'
+$ ./repos/cibuild.py -a x86_64 -r 24 --mock-opts '--no-cleanup-after --no-clean --dnf --verbose' rpms/atom/atom.spec
+$ find -name "*.spec" | xargs ./repos/cibuild.py -a x86_64 -r 24 --mock-opts '--no-cleanup-after --no-clean --dnf --verbose'
 $ tailf output/24/x86_64/*.log  # 查看编译日志
 ```
 
