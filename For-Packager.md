@@ -24,9 +24,10 @@ gpgcheck=0
 
 ```
 $ cd repo
-$ ./repos/cibuild.py -a x86_64 -r 24 --mock-opts '--no-cleanup-after --no-clean --dnf --verbose' rpms/atom/atom.spec
-$ find -name "*.spec" | xargs ./repos/cibuild.py -a x86_64 -r 24 --mock-opts '--no-cleanup-after --no-clean --dnf --verbose'
+$ ./repos/cibuild.py -a x86_64 -r 24 --mock-opts '--no-cleanup-after --no-clean --dnf' -v rpms/atom/atom.spec
+$ find -name "*.spec" | xargs ./repos/cibuild.py -a x86_64 -r 24 --mock-opts '--no-cleanup-after --no-clean --dnf' -v
 $ tailf output/24/x86_64/*.log  # 查看编译日志
+$ tailf result.log  # 查看编译结果
 ```
 
 RPM 包将保存至 `output` 目录，您也可以使用 `-o` 选项设置输出目录。其他选项请执行 `./repos/cibuild.py -h` 查看。
