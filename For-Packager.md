@@ -5,6 +5,7 @@
 ```
 $ sudo dnf install redhat-rpm-config rpm-build mock rpmdevtools rpmlint
 $ sudo usermod -a -G mock <用户名>  # 将您的账户加入 mock 组
+$ cp /etc/mock/site-defaults.cfg ~/.config/mock.cfg  # 酌情修改 mock 配置
 $ git clone https://github.com/FZUG/repo/
 ```
 
