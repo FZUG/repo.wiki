@@ -1,16 +1,8 @@
-## 中文指南
+## Welcome
+欢迎使用 [Fedora Zh User Group 软件源](https://repo.fdzh.org)。本软件源由 [Fedora 中文社区成员](https://github.com/FZUG/members)负责维护，致力于为使用 Fedora 的中文用户提供丰富的软件。
 
-- [安装 FZUG 源](https://github.com/FZUG/repo/wiki/%E6%B7%BB%E5%8A%A0-FZUG-%E6%BA%90) (For Fedora Only)
-- [安装 Chrome](https://github.com/FZUG/repo/wiki/%E5%AE%89%E8%A3%85-Chrome) (For Linux/Windows/OS X)
-- [安装 Vivaldi](https://github.com/FZUG/repo/wiki/%E5%AE%89%E8%A3%85-Vivaldi) (For Linux)
-- [Fedora 中使用 yaourt](https://github.com/FZUG/repo/wiki/%E4%BD%BF%E7%94%A8-yaourt)
-- [安装 Oracle JDK](https://github.com/FZUG/repo/wiki/%E5%AE%89%E8%A3%85-Oracle-JDK)
-- [[Sogou-Pinyin-常见问题|Sogou-Pinyin-常见问题]]
+Fedora 是一款知名度很高的 GNU/Linux 发行版，由 Fedora Project 社区开发，目标是为桌面用户构建一套快速、稳定、强大的开源操作系统。它允许任何人自由地使用、修改和重发布。Fedora 项目由 Fedora 基金会管理，[Red Hat](https://www.redhat.com/) 赞助，它为 Fedora 提供[基础设施](https://fedoraproject.org/wiki/Infrastructure)及资源，并鼓励协作和培养创新技术。这些新技术的一部分将会集成到红帽公司的产品中。
 
-## English Guide
-
-- [Add FZUG repository](https://github.com/FZUG/repo/wiki/Add-FZUG-Repository) (For Fedora Only)
-- [Installation Chrome](https://github.com/FZUG/repo/wiki/Install-Chrome) (For Linux/Windows/OS X)
-- [Installation Vivaldi](https://github.com/FZUG/repo/wiki/Install-Vivaldi) (For Linux)
-- [Use yaourt in Fedora](https://github.com/FZUG/repo/wiki/use-yaourt)
-- [Install Oracle JDK](https://github.com/FZUG/repo/wiki/Install-Oracle-JDK)
+### 参考
+- [Fedora Wikipedia](https://zh.wikipedia.org/wiki/Fedora)
+- [Fedora Project Wiki](https://fedoraproject.org/wiki/Fedora_Project_Wiki)
