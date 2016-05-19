@@ -19,6 +19,6 @@ English Guide
 
 Contributing
 - [For Packager](https://github.com/FZUG/repo/wiki/For-Packager)
-- [如何创建 GNU Hello RPM 包](https://fedoraproject.org/wiki/How_to_create_a_GNU_Hello_RPM_package/zh-cn)
+- [如何创建 Hello RPM 包](https://fedoraproject.org/wiki/How_to_create_a_GNU_Hello_RPM_package/zh-cn)
 - [如何创建 RPM 包](https://fedoraproject.org/wiki/How_to_create_an_RPM_package/zh-cn)
 - [打包脚本片段](https://fedoraproject.org/wiki/How_to_create_an_RPM_package/zh-hk)
