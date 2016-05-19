@@ -1,4 +1,4 @@
-Chinese
+Chinese Guide
 - [安装 FZUG 源](https://github.com/FZUG/repo/wiki/%E6%B7%BB%E5%8A%A0-FZUG-%E6%BA%90)
 - [安装 Chrome](https://github.com/FZUG/repo/wiki/%E5%AE%89%E8%A3%85-Chrome)
 - [安装 Vivaldi](https://github.com/FZUG/repo/wiki/%E5%AE%89%E8%A3%85-Vivaldi)
@@ -8,7 +8,7 @@ Chinese
 - [Sway 窗口管理器](https://github.com/FZUG/repo/wiki/Sway-WM)
 - [升级 Fedora](https://github.com/FZUG/repo/wiki/%E5%8D%87%E7%BA%A7-Fedora)
 
-English
+English Guide
 - [Add FZUG Repository](https://github.com/FZUG/repo/wiki/Add-FZUG-Repository)
 - [Install Chrome](https://github.com/FZUG/repo/wiki/Install-Chrome)
 - [Install Vivaldi](https://github.com/FZUG/repo/wiki/Install-Vivaldi)
