@@ -1,7 +1,7 @@
 Now, the FZUG repository added oracle-jdk package, since no longer need to configure the environment variables.
 
 ```
-$ sudo dnf install oracle-jdk
+$ sudo dnf install oracle-jdk7 oracle-jdk8
 ```
 
 When you install the package, it will be download the JDK from Oracle's official website.
