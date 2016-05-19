@@ -2,6 +2,7 @@ Chinese Guide
 - [安装 FZUG 源](https://github.com/FZUG/repo/wiki/%E6%B7%BB%E5%8A%A0-FZUG-%E6%BA%90)
 - [安装 Chrome](https://github.com/FZUG/repo/wiki/%E5%AE%89%E8%A3%85-Chrome) (For All)
 - [安装 Vivaldi](https://github.com/FZUG/repo/wiki/%E5%AE%89%E8%A3%85-Vivaldi)
+- [安装 Chromium](https://github.com/FZUG/repo/wiki/%E5%AE%89%E8%A3%85-Chromium)
 - [安装 Oracle JDK](https://github.com/FZUG/repo/wiki/%E5%AE%89%E8%A3%85-Oracle-JDK)
 - [Sogou-Pinyin 常见问题](https://github.com/FZUG/repo/wiki/Sogou-Pinyin-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 - [Fedora 中使用 yaourt](https://github.com/FZUG/repo/wiki/%E4%BD%BF%E7%94%A8-yaourt)
