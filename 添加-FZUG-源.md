@@ -2,11 +2,9 @@
 
 ## 注意事项
 
-一些软件依赖 rpmfusion 源，请事先[自行添加](http://rpmfusion.org/Configuration)。
+一些软件依赖 [RPM Fusion](http://rpmfusion.org) 源，请事先[自行添加](http://rpmfusion.org/Configuration)。Fedora 24 请添加 [RPMFusion-FZUG](https://repo.fdzh.org/FZUG/rpmfusion) 源。
 
 ## 1.添加 FZUG 源
-
-### Fedora 22+
 
     # dnf config-manager --add-repo=http://repo.fdzh.org/FZUG/FZUG.repo
 
@@ -21,18 +19,10 @@
 
 ## 2.安装软件   
 
-### Fedora 22+
-
     # dnf install [PackageName]
-
-### Fedora 21
-
-    # yum install [PackageName]
 
 
 ## 3.查看软件包列表   
-
-### Fedora 22+
 
     $ dnf list --disablerepo=* --enablerepo=fzug-free --enablerepo=fzug-nonfree | grep -i fzug
 
