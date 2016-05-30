@@ -16,6 +16,7 @@ English Guide
 - [Install Chromium](https://github.com/FZUG/repo/wiki/Install-Chromium)
 - [Install Oracle JDK](https://github.com/FZUG/repo/wiki/Install-Oracle-JDK)
 - [use yaourt](https://github.com/FZUG/repo/wiki/use-yaourt)
+- [Install atom editor](https://github.com/FZUG/repo/wiki/Install-atom-editor)
 
 Contributing
 - [For Packager](https://github.com/FZUG/repo/wiki/For-Packager)
