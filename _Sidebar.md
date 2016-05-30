@@ -4,6 +4,7 @@ Chinese Guide
 - [安装 Vivaldi](https://github.com/FZUG/repo/wiki/%E5%AE%89%E8%A3%85-Vivaldi)
 - [安装 Chromium](https://github.com/FZUG/repo/wiki/%E5%AE%89%E8%A3%85-Chromium)
 - [安装 Oracle JDK](https://github.com/FZUG/repo/wiki/%E5%AE%89%E8%A3%85-Oracle-JDK)
+- [安装 Atom](https://github.com/FZUG/repo/wiki/%E5%AE%89%E8%A3%85-Atom)
 - [Sogou-Pinyin 常见问题](https://github.com/FZUG/repo/wiki/Sogou-Pinyin-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 - [Fedora 中使用 yaourt](https://github.com/FZUG/repo/wiki/%E4%BD%BF%E7%94%A8-yaourt)
 - [Sway 窗口管理器](https://github.com/FZUG/repo/wiki/Sway-WM)
