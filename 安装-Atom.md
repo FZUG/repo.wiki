@@ -1,4 +1,4 @@
-Atom is a hackable text editor for the 21st century, built on Electron(atom-shell), and based on everything we love about our favorite editors. We designed it to be deeply customizable, but still approachable using the default configuration. Visit [https://atom.io](https://atom.io to ) to learn more. 
+[Atom](https://atom.io) 是 [Github](https://github.com) 基于 [Electron](https://electron.atom.io) 开发的跨平台文本编辑器。具有简洁和直观的图形用户界面，丰富的扩展插件，支持多种编程语言，内置 JS 调试，自动完成和分屏，及文件管理等功能。访问 [https://atom.io](https://atom.io) 了解更多信息。
 
 SPEC 文件：[https://github.com/FZUG/repo](https://github.com/FZUG/repo/blob/master/rpms/atom/atom.spec)
 
