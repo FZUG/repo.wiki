@@ -51,3 +51,14 @@ $ vim ~/.atom/packages/atom-ctags/node_modules/ctags/src/ctags.coffee
 {Tags} = require(atom.config.resourcePath + '/node_modules/ctags/build/Release/ctags.node')   # for fc25+
 #{Tags} = require(process.resourcesPath + '/app.asar.unpacked/node_modules/symbols-view/node_modules/ctags/build/Release/ctags.node')
 ```
+
+-----
+## terminal-plus 插件启用失败
+请按照以下步骤进行修复。详情查看 [Terminal Packages Fail](https://github.com/tensor5/arch-atom/issues/12)。
+
+```bash
+$ cd ~/.atom/packages/terminal-plus/node_modules/pty.js
+$ vim package.json  # 修改 nan 版本为最新版
+   "nan": "~2.3"
+$ apm install
+```
