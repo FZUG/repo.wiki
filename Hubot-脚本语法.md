@@ -335,7 +335,7 @@ Hubot 使用 [npm](https://github.com/isaacs/npm) 管理依赖。额外依赖需
 
 如果您使用 hubot-scripts 脚本，注意需要将脚本文档注明的依赖写入 `package.json`。请确保以有效的 JSON 格式添加依赖。
 
-# Timeouts and Intervals
+## Timeouts and Intervals
 
 Hubot 可使用 JavaScript 内置 [setTimeout](http://nodejs.org/api/timers.html#timers_settimeout_callback_delay_arg) 设置超时。它是一个回调方法，调用回调函数前需要等待。
 
