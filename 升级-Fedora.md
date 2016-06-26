@@ -1,4 +1,4 @@
-Fedora 24 Beta 已于 2016年 5月 10日发布。该版本更新 glibc 至 2.23，更新编译器至 GCC 6，更新 GNOME 3.20，并包含许多安全更新和 Bug 修复。喜欢使用新版本的用户，可以使用以下方式升级系统。
+Fedora 24 Release 已于 2016年 6月 21日发布。该版本更新 glibc 至 2.23，更新编译器至 GCC 6，更新 GNOME 3.20，并包含许多安全更新和 Bug 修复。喜欢使用新版本的用户，可以使用以下方式升级系统。
 
 ## 使用 DNF system upgrade 插件升级
 ```bash
@@ -51,24 +51,24 @@ $ reboot
 ## 手动升级
 ### 升级至 fc24
 ```bash
-# systemctl isolate multi-user.target  # 切换至 TUI
-# dnf upgrade
-# dnf clean all
-# dnf distro-sync --releasever=24 --setopt=deltarpm=false \
+$ sudo systemctl isolate multi-user.target  # 切换至 TUI
+$ sudo dnf upgrade
+$ sudo dnf clean all
+$ sudo dnf distro-sync --releasever=24 --setopt=deltarpm=false \
   --disablerepo=\* --enablerepo=fedora --enablerepo=updates --nogpgcheck
-# touch /.autorelabel
+$ sudo touch /.autorelabel
 ```
 建议清理 `/var/cache/yum`, `/var/cache/dnf`, `/var/cache/mock`, `/var/lib/mock` 等目录。
 
 ### 升级至 Rawhide
 ```bash
-# dnf upgrade
-# dnf install dnf-plugins-core fedora-repos-rawhide
-# dnf config-manager --set-disabled fedora updates updates-testing
-# dnf config-manager --set-enabled rawhide
-# dnf clean -q dbcache plugins metadata
-# dnf distro-sync --releasever=rawhide --setopt=deltarpm=false --nogpgcheck
-# touch /.autorelabel
+$ sudo dnf upgrade
+$ sudo dnf install dnf-plugins-core fedora-repos-rawhide
+$ sudo dnf config-manager --set-disabled fedora updates updates-testing
+$ sudo dnf config-manager --set-enabled rawhide
+$ sudo dnf clean -q dbcache plugins metadata
+$ sudo dnf distro-sync --releasever=rawhide --setopt=deltarpm=false --nogpgcheck
+$ sudo touch /.autorelabel
 ```
 
 ## 参考：
