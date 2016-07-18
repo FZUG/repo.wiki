@@ -7,7 +7,7 @@ $ sudo dnf install dnf-plugin-system-upgrade  # 安装插件
 $ sudo dnf system-upgrade download --refresh --releasever=[23|24|rawhide]  # 下载包
 $ sudo dnf system-upgrade reboot  # 重启执行升级操作
 ```
-如果某些依赖不满足，升级将终止，可添加 `--allowerasing` 选项跳过。这可能是第三方源还未进行更新。建议卸载这些依赖不满足的包。添加 `--best` 选项，可查看依赖问题的详细信息。
+如果某些依赖不满足，升级将终止，可添加 `--allowerasing` 选项删除依赖损坏的包。这可能是第三方源还未进行更新。建议卸载这些依赖不满足的包。添加 `--best` 选项，可查看依赖问题的详细信息。
 
 ### 升级后操作
 - 更新系统配置文件：  
