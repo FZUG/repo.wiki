@@ -69,8 +69,11 @@ $ zypper install google-chrome-{stable,beta,unstable}   (openSUSE)
 
 ## Version API
 
-可通过 [version.csv](https://repo.fdzh.org/chrome/version.csv), [version.json](https://repo.fdzh.org/chrome/version.json), [getchrome](https://api.shuax.com/tools/getchrome) 检查 Chrome 版本。
+可通过 [version.csv](https://repo.fdzh.org/chrome/version.csv), [version.json](https://repo.fdzh.org/chrome/version.json), [api/v1.0/chrome](https://repo.fdzh.org/api/v1.0/chrome), [getchrome](https://api.shuax.com/tools/getchrome) 检查 Chrome 版本。
 
+```
+$ curl https://repo.fdzh.org/api/v1.0/chrome?os=win&channel=dev&arch=x64
+```
 
 ## Changelog
 
