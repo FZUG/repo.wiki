@@ -14,7 +14,7 @@
 
 或
 
-    # wget http://repo.fdzh.org/FZUG/FZUG.repo -P /etc/yum.repos.d/` 
+    # wget http://repo.fdzh.org/FZUG/FZUG.repo -P /etc/yum.repos.d/ 
 
 
 ## 2.安装软件   
