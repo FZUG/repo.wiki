@@ -26,3 +26,4 @@ Contributing
 - [Create RPM package](https://fedoraproject.org/wiki/How_to_create_an_RPM_package/zh-cn)
 - [打包脚本片段](https://fedoraproject.org/wiki/How_to_create_an_RPM_package/zh-hk)
 - [Hubot 脚本语法](https://github.com/FZUG/repo/wiki/Hubot-脚本语法)
+- [QR Code API](https://github.com/FZUG/repo/wiki/QR-Code-API)
