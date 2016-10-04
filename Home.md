@@ -6,3 +6,6 @@ Fedora 是一款知名度很高的 GNU/Linux 发行版，由 Fedora Project 社�
 ### 参考
 - [Fedora Wikipedia](https://zh.wikipedia.org/wiki/Fedora)
 - [Fedora Project Wiki](https://fedoraproject.org/wiki/Fedora_Project_Wiki)
+
+![Fedora Wikipedia](https://repo.fdzh.org/blog/api/v1.0/qrcode?url=https://zh.wikipedia.org/wiki/Fedora&version=2&box_size=8&border=1) ![Fedora Project Wiki](https://repo.fdzh.org/blog/api/v1.0/qrcode?url=https://fedoraproject.org/wiki/Fedora_Project_Wiki/zh-cn&box_size=6&border=1&version=2)   
+___ (Fedora Wikipedia) ____ (Fedora Project Wiki)
