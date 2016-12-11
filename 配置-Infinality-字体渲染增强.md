@@ -8,7 +8,7 @@ Infinality 是一个致力于改善 Fedora 等主流 Linux 操作系统字体渲
 1. 安装基于 Infinality 优化的 `freetype` 字体渲染引擎库和 `fontconfig` 字体配置包
 
 ```bash
-# dnf install --allowerasing cairo-infinality fontconfig-infinality freetype-infinality
+$ dnf install --allowerasing cairo-infinality fontconfig-infinality freetype-infinality
 ```
 
 注意，通过 `--allowerasing` 参数可以使 dnf 卸载有冲突的老库再安装新的 Infinality 库。
@@ -17,9 +17,9 @@ Infinality 是一个致力于改善 Fedora 等主流 Linux 操作系统字体渲
 安装完毕后，可在 /usr/share/doc 目录下找到两个目录：`freetype-infinality` 和 `fontconfig-infinality`。这两个目录中都有 README 等自述文件比较详细地介绍了 Infinality 优化编译字体渲染引擎库的相关配置方法。根据其文档说明，我们需要执行以下操作：
 
 ```bash
-# cp /usr/share/doc/freetype-infinality/infinality-settings-generic /etc/profile.d/infinality-settings-generic.sh
-# cp /usr/share/doc/freetype-infinality/infinality-settings.sh /etc/X11/xinit/xinitrc.d/
-# chmod a+x /etc/X11/xinit/xinitrc.d/infinality-settings.sh
+$ cp /usr/share/doc/freetype-infinality/infinality-settings-generic /etc/profile.d/infinality-settings-generic.sh
+$ cp /usr/share/doc/freetype-infinality/infinality-settings.sh /etc/X11/xinit/xinitrc.d/
+$ chmod a+x /etc/X11/xinit/xinitrc.d/infinality-settings.sh
 ```
 
 上述配置是关键的字体渲染效果配置文件，具体的配置说明可以参考这两个文件的描述。一般而言，比较合适的配置是将 `/etc/profile.d/infinality-settings-generic.sh` 文件中的 `XFT_SETTINGS` 变量中的 `Xft.autohint` 设置为 `0`；`Xft.hinting` 设置为 `1`；将 `Xft.hintstyle` 设置为 `hintfull`；将 `USE_STYLE` 设置为 `INFINALITY`（作者推荐设置）；将 `/etc/X11/xinit/xinitrc.d/infinality-settings.sh` 文件的 `INFINALITY_FT` 设置为 `ultimate3`（作者推荐）。
@@ -168,7 +168,7 @@ Infinality 是一个致力于改善 Fedora 等主流 Linux 操作系统字体渲
 对于 Java 程序而言，在 Linux 环境下其字体渲染总是比系统原生字体渲染效果要差。主要原因在于 Oracle 官方的 Java 内建了一套私有的字体渲染引擎，无法使用系统的 freetype 及 fontconfig 配置，且渲染效果比较差，属于和微软 cleartype 相似的渲染效果。OpenJDK 则采用的是 freetype 字体渲染引擎，但是默认并不读取系统 fontconfig 配置，且字体渲染的设置是固定的，也类似于微软 cleartype 效果，所以也不太理想。最好的办法就是，对 OpenJDK 源代码进行必要的修改，使之能够使用系统 freetype 字体渲染引擎的同时，能够读取当前系统 fontconfig 配置，并以此灵活调整 Java 中 freetype 的字体微调效果。如果自己编译 OpenJDK 的话难度较大，而 Infinality 已经提供了针对 freetype 及 fontconfig 优化编译打包好的 OpenJDK 软件包（目前基于 OpenJDK 8u92 版本代码），因此可通过 dnf 直接从 Infinality 软件源下载安装。（**FZUG 未打包**）
 
 ```bash
-# dnf install --allowerasing java-1.8.0-openjdk-infinality java-1.8.0-openjdk-infinality-headless java-1.8.0-openjdk-infinality-devel
+$ dnf install --allowerasing java-1.8.0-openjdk-infinality java-1.8.0-openjdk-infinality-headless java-1.8.0-openjdk-infinality-devel
 ```
 
 其中，前两个软件包是 OpenJDK JRE 的必要软件包，最后一个软件包是 OpenJDK JDK 的必要软件包（对于 Java 开发）。注意，不要安装`java-1.8.0-openjdk-infinality-accessibility` 软件包，因为这个软件包是 OpenJDK 为 GTK+/GNOME ATK 组件提供的接口，而 ATK 已经被废弃了，如果安装了 `java-1.8.0-openjdk-infinality-accessibility` 后会导致运行很多大型 Java Swing 程序出现错误（特别是在 Swing 使用 GTK+ 本地主题时）。Infinality 优化过的 OpenJDK 安装后，其具体位置及系统中多个 Java 如何切换当前环境变量的问题，可参考 Linux 下的 `alternatives` 命令及其使用说明，`alternatives` 命令是专门用于在 Linux 中为同时安装存在的同名但不同版本的多个软件进行切换使用而设计的，比如系统中同时安装了不同版本的 Java（JDK 或 JRE）就可以使用 alternatives 来进行当前使用版本的切换操作，很方便。
@@ -178,3 +178,7 @@ Infinality 是一个致力于改善 Fedora 等主流 Linux 操作系统字体渲
 这里要注意，Oracle 官方的 JRE 根据优先级规则，可以识别 fontconfig.properties，但 OpenJDK 不能识别，必须是以 fontconfig.OS.properties 这种文件名才行（OS 是当前系统的名字，比如 Fedora、Ubuntu 等）。
 
 在安装了 Infinality 优化过的 Java 后，运行 Java Swing 程序将会发现 Swing 中的字体渲染已经完全与系统原生字体渲染完全一致，且能够跟随系统原生字体渲染调整而变化了。google 的 Noto Sans CJK 字体（官方 hinted 过）在 Infinality 优化过的 OpenJDK 中的显示效果非常好，字体 hint 微调指令起到了很好的作用。
+
+## 参考
+
+- [实现 Infinality 字体渲染增强及改善 Java 字体渲染的方法](http://www.cnblogs.com/cyberniuniu/p/5928963.html)
