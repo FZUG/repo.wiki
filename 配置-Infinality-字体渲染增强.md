@@ -182,3 +182,5 @@ $ dnf install --allowerasing java-1.8.0-openjdk-infinality java-1.8.0-openjdk-in
 ## 参考
 
 - [实现 Infinality 字体渲染增强及改善 Java 字体渲染的方法](http://www.cnblogs.com/cyberniuniu/p/5928963.html)
+- [Infinality (Arch wiki)](https://wiki.archlinux.org/index.php/Infinality)
+- [Font configuration (Arch wiki)](https://wiki.archlinux.org/index.php/Font_configuration)
