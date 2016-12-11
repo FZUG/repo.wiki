@@ -5,7 +5,7 @@ Infinality 是一个致力于改善 Fedora 等主流 Linux 操作系统字体渲
 
 ## Infinality 安装配置方法
 
-1. 安装基于 Infinality 优化的 `freetype` 字体渲染引擎库和 `fontconfig` 字体配置包
+1. 安装基于 Infinality 优化的 `freetype` 字体渲染引擎库和 `fontconfig` 字体配置包  
 
 ```bash
 $ dnf install --allowerasing cairo-infinality fontconfig-infinality freetype-infinality
@@ -13,7 +13,7 @@ $ dnf install --allowerasing cairo-infinality fontconfig-infinality freetype-inf
 
 注意，通过 `--allowerasing` 参数可以使 dnf 卸载有冲突的老库再安装新的 Infinality 库。
 
-2. 编辑 Infinality 配置文件
+2. 编辑 Infinality 配置文件  
 安装完毕后，可在 /usr/share/doc 目录下找到两个目录：`freetype-infinality` 和 `fontconfig-infinality`。这两个目录中都有 README 等自述文件比较详细地介绍了 Infinality 优化编译字体渲染引擎库的相关配置方法。根据其文档说明，我们需要执行以下操作：
 
 ```bash
