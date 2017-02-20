@@ -1,4 +1,4 @@
-Fedora 24 Release 已于 2016年 6月 21日发布。该版本更新 glibc 至 2.23，更新编译器至 GCC 6，更新 GNOME 3.20，并包含许多安全更新和 Bug 修复。喜欢使用新版本的用户，可以使用以下方式升级系统。
+请参考[官方维基](https://fedoraproject.org/wiki/DNF_system_upgrade)。
 
 ## 使用 DNF system upgrade 插件升级
 ```bash
