@@ -10,6 +10,7 @@ Chinese Guide
 - [Sway 窗口管理器](https://github.com/FZUG/repo/wiki/Sway-WM)
 - [升级 Fedora](https://github.com/FZUG/repo/wiki/%E5%8D%87%E7%BA%A7-Fedora)
 - [配置 Infinality 字体渲染增强](https://github.com/FZUG/repo/wiki/%E9%85%8D%E7%BD%AE-Infinality-%E5%AD%97%E4%BD%93%E6%B8%B2%E6%9F%93%E5%A2%9E%E5%BC%BA)
+- [捐赠](https://github.com/FZUG/repo/wiki/%E6%8D%90%E8%B5%A0)
 
 English Guide
 - [Add FZUG Repository](https://github.com/FZUG/repo/wiki/Add-FZUG-Repository)
