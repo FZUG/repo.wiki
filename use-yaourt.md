@@ -123,7 +123,7 @@ A: Archlinux strictly abide by the FHS, the file system directory structure is v
 
 Q: How to solve the dependency issues?
 
-A: First, you need execution `ldd` command for you software. You will be see "`libXXX.so.X => no fonund`". Then, you need use `DNF` found this library (Ex, `dnf provides */libXXX.so.X`). Finally, install these packages. If `DNF` did not find the package, you will be use `pacman/yaourt` query dependent (`yaourt -Qi ppsspp`) and install it (`yaourt ffmpeg`). Finally, use `yaourt-link` link to the system (`yaourt-link -s ffmpeg`). The `yaourt-link` does **not overwrite** existing files. (Docker may be a better solution)
+A: First, you need execution `ldd` command for you software. You will be see "`libXXX.so.X => no fonund`". Then, you need to use `DNF` to find this library (Ex, `dnf provides */libXXX.so.X`). Finally, install these packages. If `DNF` did not find the package, you will be use `pacman/yaourt` query dependent (`yaourt -Qi ppsspp`) and install it (`yaourt ffmpeg`). Finally, use `yaourt-link` link to the system (`yaourt-link -s ffmpeg`). The `yaourt-link` does **not overwrite** existing files. (Docker may be a better solution)
 
 Happy Hacking! :_)
 
