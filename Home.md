@@ -2,4 +2,4 @@
 
 欲了解更多有关 Fedora GNU/Linux 发行版的详情，请参阅[项目维基](https://fedoraproject.org/wiki/Fedora_Project_Wiki)。
 
-![Fedora 项目维基二维码](https://repo.fdzh.org/blog/api/v1.0/qrcode?url=https://fedoraproject.org/wiki/Fedora_Project_Wiki/zh-cn&box_size=6&border=1&version=2)
+![Fedora 项目维基二维码](https://repo.fdzh.org/blog/api/v1.0/qrcode?url=https://fedoraproject.org/wiki/Fedora_Project_Wiki/zh-cn&box_size=6&border=1&version=2)adf
