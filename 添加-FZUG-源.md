@@ -2,19 +2,25 @@
 
 ## 注意事项
 
-一些软件依赖 [RPM Fusion](http://rpmfusion.org) 源，请事先[自行添加](http://rpmfusion.org/Configuration)。Fedora 24 请添加 [RPMFusion-FZUG](https://repo.fdzh.org/FZUG/rpmfusion) 源。
+一些软件依赖 [RPM Fusion](http://rpmfusion.org) 源，请事先[自行添加](http://rpmfusion.org/Configuration)。
 
 ## 1.添加 FZUG 源
 
-    # dnf config-manager --add-repo=http://repo.fdzh.org/FZUG/FZUG.repo
+Fedora 26 用户：
+
+    # dnf install https://repo.fdzh.org/FZUG/free/26/x86_64/fzug-release-26-0.2.noarch.rpm
+
+Fedora 25 用户：
+
+    # dnf install https://repo.fdzh.org/FZUG/free/25/x86_64/fzug-release-25-0.1.noarch.rpm
+
+其他方法：
+
+    # dnf config-manager --add-repo=https://repo.fdzh.org/FZUG/FZUG.repo
 
 或
 
-    # dnf install http://repo.fdzh.org/FZUG/free/23/x86_64/fzug-release-23-0.1.noarch.rpm
-
-或
-
-    # wget http://repo.fdzh.org/FZUG/FZUG.repo -P /etc/yum.repos.d/ 
+    # wget https://repo.fdzh.org/FZUG/FZUG.repo -P /etc/yum.repos.d/ 
 
 
 ## 2.安装软件   
