@@ -6,6 +6,10 @@
 
 ## 1.添加 FZUG 源
 
+Fedora 27 用户：
+
+    # dnf install https://repo.fdzh.org/FZUG/free/27/x86_64/noarch/fzug-release-27-0.2.noarch.rpm
+
 Fedora 26 用户：
 
     # dnf install https://repo.fdzh.org/FZUG/free/26/x86_64/fzug-release-26-0.2.noarch.rpm
