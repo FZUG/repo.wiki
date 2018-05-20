@@ -1,3 +1,7 @@
+**醒目：由于 Fedora 新版本的字体渲染效果和 Infinality 效果已经很相似，Infinality 上游已经停止开发，转而推荐系统默认配置。另外， Infinality 配置会给 Wine、升级等带来问题，所以我们已经不再提供 Infinality 包。本页面会在一段时间后归档。**
+
+***
+
 Fedora 25 字体渲染引擎 freetype 及字体配置工具 fontconfig 采用的是未经优化的编译及设置，字体渲染效果比较差。而某些 Linux 发行版的桌面字体渲染看起来很好，甚至能够接近苹果 mac OS 系统的效果，实际上是对 freetype 字体渲染引擎进行了修改的缘故。为此，我们可以通过安装经过修改的 freetype 及 fontconfig 软件包来实现基于 Infinality 的字体渲染效果。
 
 Infinality 是一个致力于改善 Fedora 等主流 Linux 操作系统字体渲染效果的解决方案，包括重新优化编译的 freetype 库，fontconfig 配置包等。原 Infinality 网站已经很久没有再更新了，现在又有新的开发人员在 github 上继续进行 Infinality 的开发，并为 Fedora 23/24 提供了打包好的 repo 软件源。新的 Infinality 官网为 https://danielrenninghoff.com （目前，FZUG 已添加了最新版本的 freetype, fontconfig 软件包）。
