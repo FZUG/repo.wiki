@@ -1,4 +1,4 @@
-**醒目：由于 Fedora 新版本的字体渲染效果和 Infinality 效果已经很相似，Infinality 上游已经停止开发，转而推荐系统默认配置。另外， Infinality 配置会给 Wine、升级等带来问题，所以我们已经不再提供 Infinality 包。本页面会在一段时间后归档。**
+**醒目：由于 Fedora 新版本的字体渲染效果和 Infinality 效果已经很相似，Infinality 上游已经停止开发，转而推荐系统默认配置。另外， Infinality 配置会给 Wine、升级等带来问题，所以我们已经不再提供 Infinality 包。本页面会在不久的将来归档。**
 
 ***
 
