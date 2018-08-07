@@ -1,6 +1,8 @@
 # Still a draft
 # Package build order
 The following package names are based on the ones that is in Fedora repo. To distinguish with retired packages, deepin-movie is listed as the upstream name in the following section.
+
+Build requires only listed the ones in the nearest bulk.
 ## Bulk 1
 | Name | Build Requires | Is leaf package? |
 | --- | --- | --- |
