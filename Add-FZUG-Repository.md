@@ -2,7 +2,7 @@
 
 ## Note
 
-Some applications depend on applications in the [RPM Fusion](http://rpmfusion.org/) repository. To install them, you need to first [add the rpmfusion repository](http://hack.fdzh.org/item?id=594) on your own.
+Some applications depend on applications in the [RPM Fusion](http://rpmfusion.org/) repository. To install them, you need to first add the rpmfusion repository on your own.
 
 ## 1.Add FZUG repository
 
