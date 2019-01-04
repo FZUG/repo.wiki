@@ -6,21 +6,14 @@ Some applications depend on applications in the [RPM Fusion](http://rpmfusion.or
 
 ## 1.Add FZUG repository
 
-If you are using Fedora 26, issue
+Fedora 29
 
-    # dnf install https://repo.fdzh.org/FZUG/free/26/x86_64/fzug-release-26-0.2.noarch.rpm
+    # dnf install https://mirrors.tuna.tsinghua.edu.cn/fzug/free/29/x86_64/fzug-release-29-0.1.noarch.rpm
 
-If you are using Fedora 25, issue
+Fedora 28
 
-    # dnf install https://repo.fdzh.org/FZUG/free/25/x86_64/fzug-release-25-0.1.noarch.rpm
+    # dnf install https://mirrors.tuna.tsinghua.edu.cn/fzug/free/28/x86_64/fzug-release-28-0.1.noarch.rpm
 
-Alternative method:
-
-    # dnf config-manager --add-repo=https://repo.fdzh.org/FZUG/FZUG.repo
-
-Or:
-
-    # wget https://repo.fdzh.org/FZUG/FZUG.repo -P /etc/yum.repos.d/ 
 
 ## 2.Install Software   
 
