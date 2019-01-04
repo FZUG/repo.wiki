@@ -7,9 +7,11 @@
 ## 1.添加 FZUG 源
 
 Fedora 29 用户
+
     # dnf install https://mirrors.tuna.tsinghua.edu.cn/fzug/free/29/x86_64/fzug-release-29-0.1.noarch.rpm
 
 Fedora 28 用户
+
     # dnf install https://mirrors.tuna.tsinghua.edu.cn/fzug/free/28/x86_64/fzug-release-28-0.1.noarch.rpm
 
 ## 2.安装软件   
