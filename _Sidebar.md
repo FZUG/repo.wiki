@@ -10,6 +10,7 @@
 - [捐赠](https://github.com/FZUG/repo/wiki/%E6%8D%90%E8%B5%A0)
 
 贡献指南
+- [中文社区打包分类指南](https://github.com/FZUG/repo/wiki/%E4%B8%AD%E6%96%87%E7%A4%BE%E5%8C%BA%E6%89%93%E5%8C%85%E5%88%86%E7%B1%BB%E6%8C%87%E5%8D%97)
 - [Fedora Developer Portal](https://developer.fedoraproject.org/)
 - [For Packager](https://github.com/FZUG/repo/wiki/For-Packager)
 - [Create Hello RPM package](https://fedoraproject.org/wiki/How_to_create_a_GNU_Hello_RPM_package/zh-cn)
