@@ -6,13 +6,11 @@
 
 ## 1.添加 FZUG 源
 
-Fedora 29 用户
+Fedora 30 用户
 
-    # dnf install https://mirrors.tuna.tsinghua.edu.cn/fzug/free/29/x86_64/fzug-release-29-0.1.noarch.rpm
+    # dnf install https://mirrors.tuna.tsinghua.edu.cn/fzug/free/30/x86_64/fzug-release-30-0.1.noarch.rpm
 
-Fedora 28 用户
-
-    # dnf install https://mirrors.tuna.tsinghua.edu.cn/fzug/free/28/x86_64/fzug-release-28-0.1.noarch.rpm
+Fedora 31 用户，暂时可用以上链接。虽然版本叫 30, 但是在 31 的系统上是能够正确选择 Fedora 31 的仓库的。
 
 ## 2.安装软件   
 
